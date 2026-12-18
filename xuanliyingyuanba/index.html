@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绚丽影院_沉浸式激光巨幕影厅_高端观影体验品牌</title>
+<meta name="description" content="绚丽影院是专注沉浸式高端观影的连锁影院品牌，提供激光IMAX巨幕厅、杜比全景声影厅与VIP躺座观影区，在线选座购票，享受细腻画质与震撼声场的绚丽影院体验。">
+<meta name="keywords" content="绚丽影院,沉浸式影厅,激光巨幕,杜比全景声,影院购票,高端观影">
+<meta name="theme-color" content="#0f1b3d">
+<link rel="canonical" href="https://www.xuanliyingyuan.example/">
+<meta property="og:title" content="绚丽影院_沉浸式激光巨幕影厅_高端观影体验品牌">
+<meta property="og:description" content="绚丽影院以激光巨幕与杜比全景声为核心，打造沉浸式高端观影空间，在线选座购票，感受绚丽影院的视听魅力。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "绚丽影院",
+  "description": "绚丽影院是专注沉浸式高端观影的连锁影院品牌，提供激光巨幕厅、杜比全景声影厅与VIP躺座观影区。",
+  "url": "https://www.xuanliyingyuan.example/",
+  "telephone": "400-820-2026",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海",
+    "streetAddress": "浦东新区光影大道888号绚丽中心L5"
+  },
+  "openingHours": "Mo-Su 09:00-24:00",
+  "priceRange": "¥¥",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "8642"
+  }
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{
+  --brand:#e0392b;
+  --brand-deep:#a81f16;
+  --gold:#e8b04b;
+  --ink:#0d1a33;
+  --ink-2:#1b2b4d;
+  --muted:#5c6a86;
+  --line:#e2e7f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --sky:#2f6fed;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,26,51,.10);
+  --shadow-lg:0 22px 60px rgba(13,26,51,.18);
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(.92rem,.4vw + .82rem,1rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.4vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1.4vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ============ top bar ============ */
+.topbar{
+  background:linear-gradient(90deg,#0d1a33,#1b2b4d);
+  color:#c9d5ea;
+  font-size:.8rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar a:hover{color:#fff}
+
+/* ============ header ============ */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.6rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#f26a2d 60%,var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 18px rgba(224,57,43,.35);
+}
+.logo b{color:var(--brand)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:.7rem;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);cursor:pointer;line-height:1;
+}
+.menu{display:flex;align-items:center;gap:1.2rem;font-size:.92rem}
+.menu a{color:var(--ink-2);padding:.35rem 0;position:relative;transition:color .2s}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);transition:width .25s}
+.menu a:hover,.menu a:focus-visible{color:var(--brand)}
+.menu a:hover::after,.menu a:focus-visible::after{width:100%}
+.menu .book{
+  background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:99px;font-weight:600;
+  box-shadow:0 8px 20px rgba(224,57,43,.3);transition:transform .2s,background .2s;
+}
+.menu .book::after{display:none}
+.menu .book:hover{background:var(--brand-deep);transform:translateY(-2px)}
+:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;border-radius:6px}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 80% 10%,rgba(232,176,75,.35),transparent 62%),
+    radial-gradient(700px 420px at 10% 90%,rgba(224,57,43,.42),transparent 60%),
+    linear-gradient(160deg,#0d1a33,#16244a 55%,#231436);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.45;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);letter-spacing:.02em;margin-bottom:1rem}
+.hero h1 span{color:var(--gold)}
+.hero .lead{color:#dbe4f5;font-size:clamp(.95rem,1.2vw,1.08rem);max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags li{
+  font-size:.8rem;padding:.3rem .85rem;border-radius:99px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf0fb;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:99px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#f26a2d);color:#fff;box-shadow:0 12px 28px rgba(224,57,43,.4)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(224,57,43,.5)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.18);transform:rotate(1.2deg);
+  transition:transform .5s;
+}
+.hero-poster:hover{transform:rotate(0) scale(1.015)}
+.hero-stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem)}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1rem;text-align:center}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.2vw,1.7rem);color:var(--gold)}
+.hero-stats span{font-size:.78rem;color:#c9d5ea}
+
+/* ============ section base ============ */
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:rgba(224,57,43,.09);border-radius:99px;padding:.28rem .9rem;margin-bottom:.8rem;
+}
+.sec-head p{color:var(--muted)}
+.band-alt{background:#fff}
+
+/* ============ filter ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.42rem 1.1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(224,57,43,.28)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.3rem .3rem .3rem .9rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.88rem;width:12rem;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--ink);color:#fff;border-radius:99px;padding:.4rem .95rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand)}
+.result-tip{font-size:.82rem;color:var(--muted);margin-bottom:1rem}
+
+/* ============ halls grid ============ */
+.grid-halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:rgba(224,57,43,.4)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0d1a33}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.card:hover .card-media img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(13,26,51,.82);color:#fff;
+  font-size:.72rem;padding:.24rem .7rem;border-radius:99px;backdrop-filter:blur(6px);
+}
+.badge.hot{background:var(--brand)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0}
+.meta-row{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:auto}
+.price{color:var(--brand);font-weight:800;font-size:1.05rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.mini{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:.7rem;padding:.45rem .5rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.on{background:rgba(224,57,43,.1);border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini.liked{background:rgba(47,111,237,.1);border-color:var(--sky);color:var(--sky);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ============ film strip ============ */
+.film-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.film-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;gap:.9rem;transition:.25s;
+}
+.film-item:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.film-item img{width:74px;height:104px;object-fit:cover;border-radius:.6rem;flex:0 0 auto}
+.film-item h3{font-size:1rem;margin-bottom:.3rem}
+.film-item p{font-size:.84rem;color:var(--muted);margin:0}
+.stars{color:var(--gold);font-size:.82rem;letter-spacing:.05em}
+
+/* ============ split feature ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist li{display:flex;gap:.7rem;margin-bottom:.85rem;color:var(--ink-2)}
+.checklist li b{color:var(--brand)}
+.tick{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;margin-top:.12rem;
+  background:linear-gradient(135deg,var(--brand),#f26a2d);color:#fff;display:grid;place-items:center;font-size:.72rem;
+}
+
+/* ============ timeline / news ============ */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s;display:flex;flex-direction:column;gap:.5rem}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.news-card time{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+.news-card h3{font-size:1.02rem;margin:0}
+.news-card p{font-size:.88rem;color:var(--muted);margin:0}
+.news-card .more{margin-top:auto;font-size:.82rem;color:var(--sky);font-weight:600}
+
+/* ============ FAQ ============ */
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+details.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.2rem;transition:.25s}
+details.faq[open]{border-color:rgba(224,57,43,.45);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;font-size:.96rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:700;transition:transform .25s}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq .faq-body{color:var(--muted);font-size:.9rem;padding-bottom:1rem}
+
+/* ============ CTA band ============ */
+.cta{
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  background:linear-gradient(135deg,#0d1a33,#243a6b 55%,#7b1d16);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,176,75,.5),transparent 70%);right:-90px;top:-110px;
+}
+.cta h2{color:#fff}
+.cta p{color:#d5deee;margin:0}
+.cta-form{position:relative;z-index:2;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.1rem;display:grid;gap:.6rem}
+.cta-form input,.cta-form select{
+  width:100%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.92);
+  border-radius:.7rem;padding:.62rem .8rem;font-size:.88rem;font-family:inherit;color:var(--ink);
+}
+.cta-form button{border:0;border-radius:.7rem;padding:.7rem;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--brand),#f26a2d);color:#fff;font-family:inherit;transition:.2s}
+.cta-form button:hover{filter:brightness(1.08)}
+
+/* ============ footer ============ */
+footer.site{background:#0d1a33;color:#a9b6cf;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.06em}
+footer.site a{color:#a9b6cf;font-size:.86rem;line-height:2.1;transition:color .2s}
+footer.site a:hover{color:var(--gold)}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem;font-size:1.05rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ============ floating ============ */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;z-index:70;
+  box-shadow:0 12px 26px rgba(224,57,43,.42);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:rgba(13,26,51,.94);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.86rem;z-index:90;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ modal ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,16,32,.6);backdrop-filter:blur(4px);
+  display:grid;place-items:center;z-index:100;padding:1.2rem;opacity:0;pointer-events:none;transition:.28s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(460px,100%);
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:.28s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-top:0}
+.modal p{color:var(--muted);font-size:.9rem}
+.modal-close{float:right;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:var(--muted)}
+
+/* ============ responsive ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-poster{max-width:560px}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.1rem;padding:.8rem 4vw 1.1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .2rem;border-bottom:1px dashed var(--line)}
+  .menu .book{text-align:center;margin-top:.6rem;border-bottom:0}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>绚丽影院 · 全国 32 城 68 家直营影厅 · 客服热线 400-820-2026</span>
+    <span><a href="#contact">会员权益</a> ｜ <a href="#news">光影资讯</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="绚丽影院首页">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>绚丽<b>影院</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰</button>
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <a href="#halls">影厅矩阵</a>
+      <a href="#nowee">正在热映</a>
+      <a href="#tech">视听技术</a>
+      <a href="#service">观影服务</a>
+      <a href="#news">品牌资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="book">在线选座</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>绚丽影院：把每一束光，<span>还给电影本身</span></h1>
+        <p class="lead">绚丽影院是一间以视听还原度为执念的连锁影院品牌。我们相信观影不是"看个热闹"，而是一场需要座椅、音响、银幕与空气共同配合的沉浸仪式。从 28 米激光巨幕到 64 声道全景声，从 VIP 躺座到儿童友好影厅，绚丽影院为不同人群准备了不同的观影方案。</p>
+        <ul class="hero-tags">
+          <li>激光巨幕厅</li>
+          <li>杜比全景声</li>
+          <li>VIP 躺座观影区</li>
+          <li>可调节座椅</li>
+          <li>在线选座购票</li>
+        </ul>
+        <div class="hero-cta">
+          <a href="#halls" class="btn btn-primary">查看影厅矩阵</a>
+          <a href="#tech" class="btn btn-ghost">了解视听技术</a>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="绚丽影院激光巨幕影厅内的观众席与弧形银幕" loading="eager" width="900" height="600">
+      </div>
+    </div>
+    <div class="wrap hero-stats">
+      <div><b>68</b><span>家直营影厅</span></div>
+      <div><b>32 城</b><span>覆盖城市</span></div>
+      <div><b>28 米</b><span>最大银幕宽度</span></div>
+      <div><b>4.9 分</b><span>用户综合评分</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 影厅矩阵 ===== -->
+  <section id="halls">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">HALL MATRIX</span>
+        <h2>绚丽影院影厅矩阵：六类空间，各安其位</h2>
+        <p>同一个故事，在不一样的扬声器和不一样的银幕上，会是两种体验。绚丽影院把影厅拆解为银幕、声场、座椅、动线四个维度重新设计，形成六种定位清晰的观影空间。你可以按影片类型、同伴人数和预算，快速找到最合适的那一间。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部影厅</button>
+        <button class="chip" data-filter="巨幕">巨幕</button>
+        <button class="chip" data-filter="声场">声场</button>
+        <button class="chip" data-filter="舒适">舒适</button>
+        <button class="chip" data-filter="亲子">亲子</button>
+        <div class="search-box">
+          <input type="search" id="hallSearch" placeholder="搜索影厅，如：巨幕 / 躺座" aria-label="搜索影厅">
+          <button type="button" id="hallSearchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示全部 6 个影厅，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid-halls" id="hallGrid">
+
+        <article class="card" data-cat="巨幕" data-name="星际激光巨幕厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="绚丽影院星际激光巨幕厅的宽幅银幕与阶梯观众席" loading="lazy" width="800" height="500">
+            <span class="badge hot">人气首选</span>
+          </div>
+          <div class="card-body">
+            <h3>星际激光巨幕厅</h3>
+            <p>28 米宽幅激光银幕搭配 4K 双机放映，画面亮度较传统氙灯提升约 60%，暗部层次不糊成一团。阶梯坡度经过重新计算，后排观众也不必仰头观影。</p>
+            <div class="meta-row"><span>座位 386</span><span>4K 激光</span><span class="price">¥89 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="星际激光巨幕厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="1268">👍 1268</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="声场" data-name="天穹全景声厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="绚丽影院天穹全景声厅顶部扬声器阵列与环绕屏幕" loading="lazy" width="800" height="500">
+            <span class="badge">声音控精选</span>
+          </div>
+          <div class="card-body">
+            <h3>天穹全景声厅</h3>
+            <p>64 只独立扬声器布置于银幕四周与天花板，声音从上方落下、从身后掠过。动作片的爆炸有方向，悬疑片的呼吸有距离，这是绚丽影院最受欢迎的声音方案。</p>
+            <div class="meta-row"><span>座位 268</span><span>64 声道</span><span class="price">¥79 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="天穹全景声厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="974">👍 974</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舒适" data-name="云端 VIP 躺座厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=70" alt="绚丽影院云端 VIP 躺座厅的宽大电动皮质躺椅与独立扶手桌" loading="lazy" width="800" height="500">
+            <span class="badge">情侣友好</span>
+          </div>
+          <div class="card-body">
+            <h3>云端 VIP 躺座厅</h3>
+            <p>每排仅设 8 座，座宽 68 厘米，电动腿托可伸展至近水平。配备独立小桌、无线充电与呼叫服务键，适合长时间观影与纪念日约会。</p>
+            <div class="meta-row"><span>座位 64</span><span>可躺 160°</span><span class="price">¥149 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="云端 VIP 躺座厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="812">👍 812</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子" data-name="童梦亲子厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=800&q=70" alt="绚丽影院童梦亲子厅的柔和灯光与儿童安全座椅" loading="lazy" width="800" height="500">
+            <span class="badge">家庭推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>童梦亲子厅</h3>
+            <p>灯光亮度提高 15%，中置人声增强，孩子听得清台词。全场座椅圆角处理，通道加宽至 1.4 米，座椅下预留安全地垫，家长可以抱着孩子从容进出。</p>
+            <div class="meta-row"><span>座位 128</span><span>柔光模式</span><span class="price">¥59 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="童梦亲子厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="655">👍 655</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="声场" data-name="黑胶复古艺术厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="绚丽影院黑胶复古艺术厅的老电影放映机与暖色灯带" loading="lazy" width="800" height="500">
+            <span class="badge">每周经典场</span>
+          </div>
+          <div class="card-body">
+            <h3>黑胶复古艺术厅</h3>
+            <p>70 座小厅，2.35:1 宽银幕，专为经典修复片与艺术电影保留放映档期。厅内保留暖色灯带与实体幕间休息提示，把老影院的时间感重新带回来。</p>
+            <div class="meta-row"><span>座位 70</span><span>宽银幕</span><span class="price">¥69 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="黑胶复古艺术厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="487">👍 487</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舒适" data-name="静音伴看厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="绚丽影院静音伴看厅的独立隔断座位与降噪声学墙面" loading="lazy" width="800" height="500">
+            <span class="badge">社恐友好</span>
+          </div>
+          <div class="card-body">
+            <h3>静音伴看厅</h3>
+            <p>座位之间设 40 厘米高隔断，厅内禁止交谈提示更为严格。墙面采用吸音毡与扩散体组合，把邻座翻找爆米花袋的声音留在他自己那里。</p>
+            <div class="meta-row"><span>座位 96</span><span>声学隔断</span><span class="price">¥99 起</span></div>
+            <div class="card-actions">
+              <button class="mini fav" data-title="静音伴看厅">☆ 收藏影厅</button>
+              <button class="mini like" data-count="531">👍 531</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 正在热映 ===== -->
+  <section id="nowee" class="band-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">NOW SHOWING</span>
+        <h2>绚丽影院本周放映：新片、经典与特别场</h2>
+        <p>绚丽影院的排片策略是"新片不留缺口，经典不断线"。除院线新片外，我们每周固定安排两场修复经典、一场艺术电影专场和一场观众投票选片，让银幕始终有话可说。</p>
+      </div>
+      <div class="film-list">
+        <article class="film-item">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=70" alt="绚丽影院正在热映的科幻大片海报" loading="lazy" width="300" height="420">
+          <div>
+            <h3>零点航行</h3>
+            <p>科幻 / 142 分钟 · 巨幕专场</p>
+            <p class="stars">★★★★★ 4.9</p>
+          </div>
+        </article>
+        <article class="film-item">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=70" alt="绚丽影院正在放映的悬疑电影海报" loading="lazy" width="300" height="420">
+          <div>
+            <h3>第九层回声</h3>
+            <p>悬疑 / 118 分钟 · 全景声专场</p>
+            <p class="stars">★★★★☆ 4.7</p>
+          </div>
+        </article>
+        <article class="film-item">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=300&q=70" alt="绚丽影院上映的家庭动画电影海报" loading="lazy" width="300" height="420">
+          <div>
+            <h3>纸飞机星球</h3>
+            <p>动画 / 104 分钟 · 亲子专场</p>
+            <p class="stars">★★★★★ 4.8</p>
+          </div>
+        </article>
+        <article class="film-item">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=300&q=70" alt="绚丽影院修复重映的经典黑白电影海报" loading="lazy" width="300" height="420">
+          <div>
+            <h3>旧时光放映单</h3>
+            <p>经典修复 / 96 分钟 · 艺术厅</p>
+            <p class="stars">★★★★☆ 4.6</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 视听技术 ===== -->
+  <section id="tech">
+    <div class="wrap split">
+      <div>
+        <span class="sec-kicker">PROJECTION &amp; SOUND</span>
+        <h2>绚丽影院坚持的三件事：亮、准、静</h2>
+        <p>很多观众说不清"影院和家里的区别在哪"，绚丽影院的答案很具体：亮得均匀，准得克制，静得彻底。这三件事决定了画面是否可信，也决定了两个小时的观影会不会变成一场疲劳。</p>
+        <ul class="checklist">
+          <li><span class="tick">✓</span><span><b>均匀亮度：</b>绚丽影院所有激光影厅采用侧面布光与自动校准，银幕中心与四角亮度差控制在 15% 以内，角落的画面同样有细节。</span></li>
+          <li><span class="tick">✓</span><span><b>克制调色：</b>放映端保留导演调色空间，不额外拉高超饱和，让肤色、草地与夜戏回到应有的颜色。</span></li>
+          <li><span class="tick">✓</span><span><b>声学降噪：</b>影厅墙体、座椅底座与通风风道均做降噪处理，背景噪声低于 35 分贝，让细雨与叹息都能被听见。</span></li>
+          <li><span class="tick">✓</span><span><b>实时监测：</b>每场放映结束后自动记录亮度衰减与声道状态，异常在 24 小时内完成检修，不需要观众反复"将就"。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="绚丽影院放映机房内的激光放映机与监测屏幕" loading="lazy" width="900" height="640">
+    </div>
+  </section>
+
+  <!-- ===== 观影服务 ===== -->
+  <section id="service" class="band-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">SERVICE</span>
+        <h2>绚丽影院观影服务：从进门到散场的细节</h2>
+        <p>舒适感从来不是某一项配置决定的，而是一连串小事的叠加。绚丽影院把这些小事写进服务手册：什么时候调暗灯光，什么位置不放引座牌，爆米花放在哪个高度最不容易碰倒。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <h3>入场与候场</h3>
+          <p>候场区提供免费寄存、自助取票与座位区可视化指引。开映前 8 分钟入场提示音响起，厅内灯光逐级调暗，不会突然一片漆黑。</p>
+        </article>
+        <article class="news-card">
+          <h3>座椅与视野</h3>
+          <p>所有影厅座椅倾角与排距按视野角重新排布，前排不远处留出充足空间；座椅布料可清洁、靠背可微调，长时间观影腰部不塌。</p>
+        </article>
+        <article class="news-card">
+          <h3>餐饮与补给</h3>
+          <p>爆米花现炒现装，提供小份与轻糖选项；饮品区常备无糖与低因选择。VIP 厅可在开映前 10 分钟通过扶手服务键点单。</p>
+        </article>
+        <article class="news-card">
+          <h3>无障碍与家庭</h3>
+          <p>每厅预留轮椅席位与陪同席，亲子厅配备母婴台与儿童增高垫。散场时优先开放无障碍通道，避免拥挤带来的不安。</p>
+        </article>
+        <article class="news-card">
+          <h3>会员与回访</h3>
+          <p>绚丽影院会员可提前 7 天购票、免费换场一次。每场结束后的小程序回访只问一个问题：这一场，哪个瞬间让你觉得值回票价？</p>
+        </article>
+        <article class="news-card">
+          <h3>放映纪律</h3>
+          <p>迟到观众由工作人员引导至边侧空座，开映 20 分钟内安静入场。厅内使用手机请调暗，明亮屏幕会为邻座带来不必要的干扰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌资讯 ===== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">JOURNAL</span>
+        <h2>绚丽影院品牌资讯与光影笔记</h2>
+        <p>我们记录影院的日常，也记录银幕背后的技术与人。以下内容来自绚丽影院的放映日志与观众来信的整理，每月更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>绚丽影院完成第 68 家影厅的声学校准</h3>
+          <p>位于浦东光影大道的旗舰厅通过第三方声学测试，背景噪声实测 33 分贝，低频响应曲线在 25 赫兹至 120 赫兹区间保持平坦。</p>
+          <span class="more">阅读光影笔记 →</span>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>"静音伴看厅"上线三个月：安静也可以被设计</h3>
+          <p>隔断高度、座椅弹簧与吸音毡的组合方案经过四次迭代，观众关于邻座干扰的反馈下降约七成。绚丽影院将把该方案推广至更多新厅。</p>
+          <span class="more">阅读光影笔记 →</span>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>观众投票选片：本月重映《旧时光放映单》</h3>
+          <p>在 4200 余张选票中，这部修复经典以 38% 的得票率胜出。绚丽影院艺术厅将在本月底加排四场，其中两场保留幕间休息。</p>
+          <span class="more">阅读光影笔记 →</span>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>亲子厅新规：银幕亮度与儿童听力保护并重</h3>
+          <p>童梦亲子厅将峰值声压限制下调至安全阈值，并以柔光模式替代全暗环境，降低低龄观众的紧张感，家长实测反馈良好。</p>
+          <span class="more">阅读光影笔记 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="band-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于绚丽影院的常见问题</h2>
+        <p>以下问题来自绚丽影院客服热线与线上留言的集中整理，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>绚丽影院的激光巨幕厅和普通厅差别大吗？</summary>
+          <div class="faq-body">差别主要体现在银幕尺寸、画面亮度与座椅排布三方面。星际激光巨幕厅银幕宽 28 米，亮度较传统氙灯放映提升约 60%，暗部细节更完整；排距与坡度重新计算，后排视野不被前排遮挡。看视效大片时体验差异最为明显。</div>
+        </details>
+        <details class="faq">
+          <summary>在线选座购票后可以退改吗？</summary>
+          <div class="faq-body">绚丽影院会员在开映前 2 小时可免费换场一次，差额多退少补；非会员可在开映前 3 小时申请退款，扣除票面 5% 的手续费。已开映场次不支持退改，特殊情况可联系客服说明。</div>
+        </details>
+        <details class="faq">
+          <summary>VIP 躺座厅的座椅可以完全放平吗？</summary>
+          <div class="faq-body">云端 VIP 躺座厅的电动腿托最大可伸展至接近水平的 160°，受排距与安全通道限制不支持完全 180° 放平。每排 8 座、中间留有宽扶手与独立小桌，长时间观影腰部压力较小。</div>
+        </details>
+        <details class="faq">
+          <summary>带小孩看电影，为什么推荐童梦亲子厅？</summary>
+          <div class="faq-body">亲子厅把灯光亮度提高约 15%，避免全暗环境让低龄观众紧张；中置人声增强，孩子更容易听清对白；座椅圆角处理，通道加宽至 1.4 米，方便家长抱娃进出。厅内还提供增高垫与母婴台。</div>
+        </details>
+        <details class="faq">
+          <summary>影厅内的音响声音会不会太大？</summary>
+          <div class="faq-body">绚丽影院所有影厅按影院标准控制峰值声压，亲子厅进一步下调至儿童保护阈值。如现场感觉不适，可随时向引座员示意，我们会协助换座或在必要时调低该场音量。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>预约一场属于你的绚丽影院体验</h2>
+          <p>留下联系方式，我们会在 30 分钟内为你确认影厅、场次与座位，并同步本周的修复经典与观众投票选片档期。线下门店亦可直接咨询引座员，获取当日空位信息。</p>
+        </div>
+        <form class="cta-form" id="bookForm" novalidate>
+          <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="tel" name="phone" placeholder="手机号码" aria-label="手机号码" required>
+          <select name="hall" aria-label="选择影厅">
+            <option>星际激光巨幕厅</option>
+            <option>天穹全景声厅</option>
+            <option>云端 VIP 躺座厅</option>
+            <option>童梦亲子厅</option>
+            <option>黑胶复古艺术厅</option>
+            <option>静音伴看厅</option>
+          </select>
+          <button type="submit">提交预约</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" aria-hidden="true">✦</span>绚丽影院</div>
+        <p style="font-size:.86rem">绚丽影院是专注沉浸式高端观影的连锁影院品牌，以激光巨幕、全景声与细致服务，为观众还原电影本来的样子。</p>
+      </div>
+      <div>
+        <h3>影厅</h3>
+        <ul>
+          <li><a href="#halls">星际激光巨幕厅</a></li>
+          <li><a href="#halls">天穹全景声厅</a></li>
+          <li><a href="#halls">云端 VIP 躺座厅</a></li>
+          <li><a href="#halls">童梦亲子厅</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#service">观影服务手册</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">在线选座预约</a></li>
+          <li><a href="#tech">视听技术说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系绚丽影院</h3>
+        <ul>
+          <li>热线：400-820-2026</li>
+          <li>地址：浦东新区光影大道 888 号 L5</li>
+          <li>营业：每日 09:00 — 24:00</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 绚丽影院 版权所有 · 以光影之名，认真对待每一次放映</span>
+      <span>绚丽影院 · 沉浸式影厅 · 激光巨幕 · 全景声</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">绚丽影院观影提示</h3>
+    <p id="modalText">感谢提交预约，我们会在 30 分钟内与您确认场次与座位。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 影厅筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var grid = document.getElementById('hallGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('hallSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(shown === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有找到匹配的影厅，换个关键词试试，例如"巨幕""躺座""亲子"。';
+      grid.appendChild(div);
+    }
+    tip.textContent = '当前显示 ' + shown + ' 个影厅' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('hallSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选影厅');
+  });
+
+  /* ---------- 收藏 / 点赞 ---------- */
+  grid.addEventListener('click', function(e){
+    var fav = e.target.closest('.fav');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      var title = fav.getAttribute('data-title');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏影厅';
+      showToast(on ? '已将「' + title + '」加入收藏' : '已取消收藏「' + title + '」');
+      return;
+    }
+    var like = e.target.closest('.like');
+    if(like){
+      if(like.dataset.locked === '1'){
+        showToast('感谢你的喜爱，这一场已点赞');
+        return;
+      }
+      var n = parseInt(like.getAttribute('data-count'), 10) || 0;
+      like.setAttribute('data-count', n + 1);
+      like.textContent = '👍 ' + (n + 1);
+      like.classList.add('liked');
+      like.dataset.locked = '1';
+      showToast('点赞成功，感谢为这个影厅加分');
+    }
+  });
+
+  /* ---------- 预约表单 ---------- */
+  var form = document.getElementById('bookForm');
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var phone = form.phone.value.trim();
+    if(!name){ showToast('请填写您的称呼'); form.name.focus(); return; }
+    if(!/^1\d{10}$/.test(phone)){ showToast('请填写 11 位手机号码'); form.phone.focus(); return; }
+    modalTitle.textContent = '预约已收到';
+    modalText.textContent = name + '，您选择的「' + form.hall.value + '」已登记，绚丽影院客服将在 30 分钟内通过 ' + phone + ' 与您确认场次与座位。';
+    modal.classList.add('show');
+    form.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('show'); });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
